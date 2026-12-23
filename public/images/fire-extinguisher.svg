@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0e8"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="900" height="420" rx="28" fill="url(#g)"/>
+<circle cx="700" cy="205" r="150" fill="#e45a25" opacity=".12"/>
+<circle cx="700" cy="205" r="112" fill="#e45a25" opacity=".12"/>
+<rect x="58" y="64" width="12" height="292" rx="6" fill="#e45a25"/>
+<text x="112" y="155" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#e45a25" letter-spacing="3">FIRE SAFETY</text>
+<text x="112" y="205" font-family="Arial,sans-serif" font-size="23" fill="#49645a">Extinguisher inspection</text>
+<text x="700" y="265" text-anchor="middle" font-family="Apple Color Emoji,Segoe UI Emoji,Noto Color Emoji,sans-serif" font-size="160">🧯</text>
+<text x="112" y="320" font-family="Arial,sans-serif" font-size="16" fill="#82968b">CAMPUSPULSE  •  REVA UNIVERSITY</text>
+</svg>
